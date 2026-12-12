@@ -4,6 +4,7 @@ import LensSDK
 /// Attach one adapter per player. Use it on the main queue and dispose the Lens handle when done.
 public final class AVPlayerLensAdapter: LensPlayerAdapter {
     public let playerName = "AVPlayer"
+    /// Lens uses the player itself to identify the session.
     public var target: AnyObject { player ?? self }
 
     private weak var player: AVPlayer?
